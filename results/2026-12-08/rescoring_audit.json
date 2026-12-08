@@ -1,0 +1,55 @@
+{
+  "scorer_sha256": "47c0e0ea1992b6b1fbace06774e0074ecab2502a20e04ed56c4083d483aeb187",
+  "fixture_passed": 329,
+  "transition_counts": {
+    "ALoDLM-8B": {
+      "C->C": 1099,
+      "W->W": 177,
+      "U->U": 321,
+      "I->I": 403
+    },
+    "Qwen3-8B": {
+      "C->C": 525,
+      "I->I": 514,
+      "U->U": 937,
+      "W->W": 24
+    },
+    "LLaDA-8B": {
+      "C->C": 775,
+      "W->W": 285,
+      "U->U": 913,
+      "I->I": 27
+    },
+    "LLaDA native": {
+      "U->U": 1831,
+      "C->C": 751,
+      "W->W": 430,
+      "I->I": 88
+    },
+    "ALoDLM-1.7B saturation": {
+      "C->C": 489,
+      "W->W": 105,
+      "I->I": 68,
+      "U->U": 118
+    }
+  },
+  "total": 9880,
+  "changed": 0,
+  "stratified_ci95_pp": {
+    "ALoDLM-8B": [
+      22.6,
+      27.6
+    ],
+    "Qwen3-8B": [
+      8.1,
+      11.7
+    ],
+    "LLaDA-8B": [
+      -5.2,
+      0.6
+    ]
+  },
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261208,
+  "scope": "R28 and complete 3-model source and native arm archives; historical R09/E10 compact ledgers lack response text/gold, so no uniform whole-project rescoring. This is replay of original rule, not independent human or Math-Verify validation."
+}
