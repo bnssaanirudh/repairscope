@@ -1,0 +1,97 @@
+group,contrast,dataset,n,old_source_C,old_target_C,old_delta_count,new_source_C,new_target_C,new_delta_count
+ALoDLM-1.7B saturation,adequate-minus-short,ALL,60,5,46,41,5,46,41
+ALoDLM-1.7B saturation,adequate-minus-short,gsm8k,20,1,16,15,1,16,15
+ALoDLM-1.7B saturation,adequate-minus-short,math500,20,1,12,11,1,12,11
+ALoDLM-1.7B saturation,adequate-minus-short,svamp,20,3,18,15,3,18,15
+ALoDLM-1.7B saturation,extended-minus-adequate,ALL,360,241,243,2,241,243,2
+ALoDLM-1.7B saturation,extended-minus-adequate,gsm8k,60,53,54,1,53,54,1
+ALoDLM-1.7B saturation,extended-minus-adequate,math500,240,133,134,1,133,134,1
+ALoDLM-1.7B saturation,extended-minus-adequate,svamp,60,55,55,0,55,55,0
+ALoDLM-8B,large-minus-small,ALL,1000,424,675,251,426,677,251
+ALoDLM-8B,large-minus-small,aime2024,30,3,7,4,3,7,4
+ALoDLM-8B,large-minus-small,aime2025,30,1,4,3,1,4,3
+ALoDLM-8B,large-minus-small,aime2026,30,0,2,2,0,2,2
+ALoDLM-8B,large-minus-small,amc2023,40,10,22,12,10,22,12
+ALoDLM-8B,large-minus-small,gsm8k,390,143,316,173,143,316,173
+ALoDLM-8B,large-minus-small,math500,240,121,161,40,123,163,40
+ALoDLM-8B,large-minus-small,svamp,240,146,163,17,146,163,17
+LLaDA native,16:full_canvas-minus-preserve,ALL,310,83,50,-33,83,50,-33
+LLaDA native,16:full_canvas-minus-preserve,aime2024,30,0,0,0,0,0,0
+LLaDA native,16:full_canvas-minus-preserve,aime2025,30,0,0,0,0,0,0
+LLaDA native,16:full_canvas-minus-preserve,aime2026,30,0,0,0,0,0,0
+LLaDA native,16:full_canvas-minus-preserve,amc2023,40,0,1,1,0,1,1
+LLaDA native,16:full_canvas-minus-preserve,gsm8k,60,34,11,-23,34,11,-23
+LLaDA native,16:full_canvas-minus-preserve,math500,60,4,3,-1,4,3,-1
+LLaDA native,16:full_canvas-minus-preserve,svamp,60,45,35,-10,45,35,-10
+LLaDA native,16:low_confidence-minus-preserve,ALL,310,83,86,3,83,86,3
+LLaDA native,16:low_confidence-minus-preserve,aime2024,30,0,0,0,0,0,0
+LLaDA native,16:low_confidence-minus-preserve,aime2025,30,0,0,0,0,0,0
+LLaDA native,16:low_confidence-minus-preserve,aime2026,30,0,0,0,0,0,0
+LLaDA native,16:low_confidence-minus-preserve,amc2023,40,0,0,0,0,0,0
+LLaDA native,16:low_confidence-minus-preserve,gsm8k,60,34,36,2,34,36,2
+LLaDA native,16:low_confidence-minus-preserve,math500,60,4,4,0,4,4,0
+LLaDA native,16:low_confidence-minus-preserve,svamp,60,45,46,1,45,46,1
+LLaDA native,16:random-minus-preserve,ALL,310,83,86,3,83,86,3
+LLaDA native,16:random-minus-preserve,aime2024,30,0,0,0,0,0,0
+LLaDA native,16:random-minus-preserve,aime2025,30,0,0,0,0,0,0
+LLaDA native,16:random-minus-preserve,aime2026,30,0,0,0,0,0,0
+LLaDA native,16:random-minus-preserve,amc2023,40,0,0,0,0,0,0
+LLaDA native,16:random-minus-preserve,gsm8k,60,34,35,1,34,35,1
+LLaDA native,16:random-minus-preserve,math500,60,4,5,1,4,5,1
+LLaDA native,16:random-minus-preserve,svamp,60,45,46,1,45,46,1
+LLaDA native,16:suffix-minus-preserve,ALL,310,83,84,1,83,84,1
+LLaDA native,16:suffix-minus-preserve,aime2024,30,0,0,0,0,0,0
+LLaDA native,16:suffix-minus-preserve,aime2025,30,0,0,0,0,0,0
+LLaDA native,16:suffix-minus-preserve,aime2026,30,0,0,0,0,0,0
+LLaDA native,16:suffix-minus-preserve,amc2023,40,0,0,0,0,0,0
+LLaDA native,16:suffix-minus-preserve,gsm8k,60,34,32,-2,34,32,-2
+LLaDA native,16:suffix-minus-preserve,math500,60,4,5,1,4,5,1
+LLaDA native,16:suffix-minus-preserve,svamp,60,45,47,2,45,47,2
+LLaDA native,8:full_canvas-minus-preserve,ALL,310,83,29,-54,83,29,-54
+LLaDA native,8:full_canvas-minus-preserve,aime2024,30,0,0,0,0,0,0
+LLaDA native,8:full_canvas-minus-preserve,aime2025,30,0,0,0,0,0,0
+LLaDA native,8:full_canvas-minus-preserve,aime2026,30,0,0,0,0,0,0
+LLaDA native,8:full_canvas-minus-preserve,amc2023,40,0,1,1,0,1,1
+LLaDA native,8:full_canvas-minus-preserve,gsm8k,60,34,6,-28,34,6,-28
+LLaDA native,8:full_canvas-minus-preserve,math500,60,4,2,-2,4,2,-2
+LLaDA native,8:full_canvas-minus-preserve,svamp,60,45,20,-25,45,20,-25
+LLaDA native,8:low_confidence-minus-preserve,ALL,310,83,86,3,83,86,3
+LLaDA native,8:low_confidence-minus-preserve,aime2024,30,0,0,0,0,0,0
+LLaDA native,8:low_confidence-minus-preserve,aime2025,30,0,0,0,0,0,0
+LLaDA native,8:low_confidence-minus-preserve,aime2026,30,0,0,0,0,0,0
+LLaDA native,8:low_confidence-minus-preserve,amc2023,40,0,0,0,0,0,0
+LLaDA native,8:low_confidence-minus-preserve,gsm8k,60,34,36,2,34,36,2
+LLaDA native,8:low_confidence-minus-preserve,math500,60,4,4,0,4,4,0
+LLaDA native,8:low_confidence-minus-preserve,svamp,60,45,46,1,45,46,1
+LLaDA native,8:random-minus-preserve,ALL,310,83,83,0,83,83,0
+LLaDA native,8:random-minus-preserve,aime2024,30,0,0,0,0,0,0
+LLaDA native,8:random-minus-preserve,aime2025,30,0,0,0,0,0,0
+LLaDA native,8:random-minus-preserve,aime2026,30,0,0,0,0,0,0
+LLaDA native,8:random-minus-preserve,amc2023,40,0,0,0,0,0,0
+LLaDA native,8:random-minus-preserve,gsm8k,60,34,34,0,34,34,0
+LLaDA native,8:random-minus-preserve,math500,60,4,4,0,4,4,0
+LLaDA native,8:random-minus-preserve,svamp,60,45,45,0,45,45,0
+LLaDA native,8:suffix-minus-preserve,ALL,310,83,81,-2,83,81,-2
+LLaDA native,8:suffix-minus-preserve,aime2024,30,0,0,0,0,0,0
+LLaDA native,8:suffix-minus-preserve,aime2025,30,0,0,0,0,0,0
+LLaDA native,8:suffix-minus-preserve,aime2026,30,0,0,0,0,0,0
+LLaDA native,8:suffix-minus-preserve,amc2023,40,0,1,1,0,1,1
+LLaDA native,8:suffix-minus-preserve,gsm8k,60,34,26,-8,34,26,-8
+LLaDA native,8:suffix-minus-preserve,math500,60,4,8,4,4,8,4
+LLaDA native,8:suffix-minus-preserve,svamp,60,45,46,1,45,46,1
+LLaDA-8B,large-minus-small,ALL,1000,399,376,-23,400,376,-24
+LLaDA-8B,large-minus-small,aime2024,30,0,0,0,0,0,0
+LLaDA-8B,large-minus-small,aime2025,30,0,0,0,0,0,0
+LLaDA-8B,large-minus-small,aime2026,30,0,0,0,0,0,0
+LLaDA-8B,large-minus-small,amc2023,40,3,0,-3,3,0,-3
+LLaDA-8B,large-minus-small,gsm8k,390,179,199,20,179,199,20
+LLaDA-8B,large-minus-small,math500,240,54,19,-35,55,19,-36
+LLaDA-8B,large-minus-small,svamp,240,163,158,-5,163,158,-5
+Qwen3-8B,large-minus-small,ALL,1000,213,312,99,215,314,99
+Qwen3-8B,large-minus-small,aime2024,30,0,1,1,0,1,1
+Qwen3-8B,large-minus-small,aime2025,30,0,0,0,0,0,0
+Qwen3-8B,large-minus-small,aime2026,30,0,0,0,0,0,0
+Qwen3-8B,large-minus-small,amc2023,40,1,12,11,1,12,11
+Qwen3-8B,large-minus-small,gsm8k,390,72,116,44,72,116,44
+Qwen3-8B,large-minus-small,math500,240,58,94,36,60,96,36
+Qwen3-8B,large-minus-small,svamp,240,82,89,7,82,89,7
