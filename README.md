@@ -22,11 +22,15 @@ Notebooks are preserved as **source code**, but outputs may be stripped before p
 
 The archived 774 native-repair attempts comprise nonexchangeable cohorts and should not be pooled into a single success rate. On 36 archived E10 problems with a pre-specified manifest, the recovered router returned 20 correct compared with 24 under preservation; it repaired one initially unsuccessful response while damaging five initially correct responses. In R06, 256-token initial generation achieved 28/48 strict successes versus 4/48 at 128 tokens. A separate fixed R08 cohort produced 19/48 versus 0/48; 256-token regeneration also achieved 19/48. None of these results validates a universally superior repair policy.
 
-## Latest scientific update — 8 December 2026
+## Scientific update — 9 December 2026 (R29 completed)
+
+See [R29 results and scope](results/2026-12-09/README.md), [verified aggregates](results/2026-12-09/verified_summary.json) and [paired effects by benchmark](results/2026-12-09/paired_effects.csv). Both frozen studies completed (1,080 arm records). LLaDA large-canvas step doubling yields +4.17 pp (95% CI -1.25 to 9.58, Holm p=0.338) at approximately double decoding time. Qwen3 cache-free prefix replay improves on the short baseline (+5.83 pp, adjusted p=0.03125) but not direct larger generation (-0.83 pp, adjusted p=1). The previous confound is partially addressed, not conclusively explained. No independent human ratings are claimed.
+
+## Earlier scientific update — 8 December 2026
 
 See [aggregate evidence and limitations](results/2026-12-08/README.md), [benchmark-level paired effects](results/2026-12-08/benchmark_effects.csv), [scorer replay](results/2026-12-08/rescoring_audit.json), [exact-arithmetic sensitivity](results/2026-12-08/paired_sensitivity.csv), and the [R29 confirmation protocol](results/2026-12-08/r29_protocol.md).
 
-The frozen scorer reproduced 9,880 archived arm records without discrepancies (329 fixtures passed). Conservative arithmetic sensitivity preserved the major conclusions, but is not independent semantic validation or Math-Verify. Across the shared 1,000-question cohort, paired strict-match differences were +25.1, +9.9 and -2.3 percentage points for ALoDLM-8B, Qwen3-8B and LLaDA-8B. LLaDA's canvas expansion also changed step density, limiting causal attribution. R29 is planned to isolate additional denoising steps at fixed canvas. No new GPU or human validation results are claimed.
+The frozen scorer reproduced 9,880 archived arm records without discrepancies (329 fixtures passed). Conservative arithmetic sensitivity preserved the major conclusions, but is not independent semantic validation or Math-Verify. Across the shared 1,000-question cohort, paired strict-match differences were +25.1, +9.9 and -2.3 percentage points for ALoDLM-8B, Qwen3-8B and LLaDA-8B. LLaDA's canvas expansion also changed step density, limiting causal attribution. R29 was planned at the time of this earlier update; completed results are linked above. No independent human validation results are claimed.
 
 ## Reproduction
 
