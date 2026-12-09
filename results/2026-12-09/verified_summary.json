@@ -1,0 +1,797 @@
+{
+  "archive_sha256": "403b3935b9caf35e2d78d2f3065abccd49e1518ce427c5237fcb0ae125e16601",
+  "phases": {
+    "density": {
+      "n": 240,
+      "records": 720,
+      "allocation": {
+        "gsm8k": 84,
+        "svamp": 51,
+        "math500": 51,
+        "amc2023": 18,
+        "aime2024": 12,
+        "aime2025": 12,
+        "aime2026": 12
+      },
+      "arms": {
+        "short128": {
+          "counts": {
+            "U": 118,
+            "W": 45,
+            "C": 75,
+            "I": 2
+          },
+          "mean_seconds": 3.652374025383627,
+          "mean_nfe": 128,
+          "mean_input_positions": 61213.86666666667,
+          "max_vram_gib": 15.962539196014404,
+          "stop_counts": {
+            "eos": 238,
+            "length": 2
+          }
+        },
+        "large128": {
+          "counts": {
+            "U": 136,
+            "W": 22,
+            "C": 76,
+            "I": 6
+          },
+          "mean_seconds": 5.282837588679376,
+          "mean_nfe": 128,
+          "mean_input_positions": 108317.86666666667,
+          "max_vram_gib": 16.328277111053467,
+          "stop_counts": {
+            "eos": 234,
+            "length": 6
+          }
+        },
+        "large256": {
+          "counts": {
+            "U": 107,
+            "W": 47,
+            "C": 86
+          },
+          "mean_seconds": 10.663740067199887,
+          "mean_nfe": 256,
+          "mean_input_positions": 216635.73333333334,
+          "max_vram_gib": 16.328277111053467,
+          "stop_counts": {
+            "eos": 240
+          }
+        }
+      },
+      "contrasts": [
+        {
+          "from_arm": "large128",
+          "to_arm": "large256",
+          "n": 240,
+          "gains": 27,
+          "losses": 17,
+          "delta_pp": 4.166666666666667,
+          "ci95_pp": [
+            -1.25,
+            9.583333333333334
+          ],
+          "standardized_delta_pp": 4.668067226890757,
+          "standardized_ci95_pp": [
+            -1.3802521008403363,
+            10.73529411764706
+          ],
+          "p": 0.17417114727072658,
+          "transitions": {
+            "U->U": 84,
+            "W->W": 11,
+            "C->C": 59,
+            "C->U": 10,
+            "I->U": 5,
+            "W->U": 8,
+            "U->C": 23,
+            "C->W": 7,
+            "W->C": 3,
+            "U->W": 29,
+            "I->C": 1
+          },
+          "by_dataset": [
+            {
+              "dataset": "aime2024",
+              "n": 12,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "aime2025",
+              "n": 12,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "aime2026",
+              "n": 12,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "amc2023",
+              "n": 18,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "gsm8k",
+              "n": 84,
+              "gains": 17,
+              "losses": 11,
+              "delta_pp": 7.142857142857143,
+              "ci95_pp": [
+                -4.761904761904762,
+                19.047619047619047
+              ]
+            },
+            {
+              "dataset": "math500",
+              "n": 51,
+              "gains": 5,
+              "losses": 0,
+              "delta_pp": 9.803921568627452,
+              "ci95_pp": [
+                1.9607843137254901,
+                17.647058823529413
+              ]
+            },
+            {
+              "dataset": "svamp",
+              "n": 51,
+              "gains": 5,
+              "losses": 6,
+              "delta_pp": -1.9607843137254901,
+              "ci95_pp": [
+                -13.72549019607843,
+                9.803921568627452
+              ]
+            }
+          ],
+          "holm_p": 0.3379556445754375
+        },
+        {
+          "from_arm": "short128",
+          "to_arm": "large256",
+          "n": 240,
+          "gains": 32,
+          "losses": 21,
+          "delta_pp": 4.583333333333333,
+          "ci95_pp": [
+            -1.25,
+            10.416666666666666
+          ],
+          "standardized_delta_pp": 5.107142857142858,
+          "standardized_ci95_pp": [
+            -1.4306722689075626,
+            11.657563025210083
+          ],
+          "p": 0.16897782228771874,
+          "transitions": {
+            "U->U": 75,
+            "W->W": 20,
+            "U->C": 26,
+            "C->U": 13,
+            "C->C": 54,
+            "W->C": 6,
+            "W->U": 19,
+            "C->W": 8,
+            "U->W": 17,
+            "I->W": 2
+          },
+          "by_dataset": [
+            {
+              "dataset": "aime2024",
+              "n": 12,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "aime2025",
+              "n": 12,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "aime2026",
+              "n": 12,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "amc2023",
+              "n": 18,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "gsm8k",
+              "n": 84,
+              "gains": 21,
+              "losses": 10,
+              "delta_pp": 13.095238095238095,
+              "ci95_pp": [
+                0,
+                26.19047619047619
+              ]
+            },
+            {
+              "dataset": "math500",
+              "n": 51,
+              "gains": 3,
+              "losses": 6,
+              "delta_pp": -5.882352941176471,
+              "ci95_pp": [
+                -17.647058823529413,
+                5.882352941176471
+              ]
+            },
+            {
+              "dataset": "svamp",
+              "n": 51,
+              "gains": 8,
+              "losses": 5,
+              "delta_pp": 5.882352941176471,
+              "ci95_pp": [
+                -7.8431372549019605,
+                19.607843137254903
+              ]
+            }
+          ],
+          "holm_p": 0.3379556445754375
+        }
+      ],
+      "descriptive_large_vs_short": {
+        "from_arm": "short128",
+        "to_arm": "large128",
+        "n": 240,
+        "gains": 26,
+        "losses": 25,
+        "delta_pp": 0.4166666666666667,
+        "ci95_pp": [
+          -5.416666666666667,
+          6.25
+        ],
+        "standardized_delta_pp": 0.43907563025210106,
+        "standardized_ci95_pp": [
+          -6.073529411764706,
+          6.951680672268908
+        ],
+        "p": 1,
+        "transitions": {
+          "U->U": 84,
+          "W->W": 11,
+          "U->C": 22,
+          "C->C": 50,
+          "U->I": 4,
+          "U->W": 8,
+          "W->U": 29,
+          "C->U": 21,
+          "W->C": 4,
+          "C->W": 3,
+          "C->I": 1,
+          "I->U": 2,
+          "W->I": 1
+        },
+        "by_dataset": [
+          {
+            "dataset": "aime2024",
+            "n": 12,
+            "gains": 0,
+            "losses": 0,
+            "delta_pp": 0,
+            "ci95_pp": [
+              0,
+              0
+            ]
+          },
+          {
+            "dataset": "aime2025",
+            "n": 12,
+            "gains": 0,
+            "losses": 0,
+            "delta_pp": 0,
+            "ci95_pp": [
+              0,
+              0
+            ]
+          },
+          {
+            "dataset": "aime2026",
+            "n": 12,
+            "gains": 0,
+            "losses": 0,
+            "delta_pp": 0,
+            "ci95_pp": [
+              0,
+              0
+            ]
+          },
+          {
+            "dataset": "amc2023",
+            "n": 18,
+            "gains": 0,
+            "losses": 0,
+            "delta_pp": 0,
+            "ci95_pp": [
+              0,
+              0
+            ]
+          },
+          {
+            "dataset": "gsm8k",
+            "n": 84,
+            "gains": 19,
+            "losses": 14,
+            "delta_pp": 5.9523809523809526,
+            "ci95_pp": [
+              -7.142857142857143,
+              19.047619047619047
+            ]
+          },
+          {
+            "dataset": "math500",
+            "n": 51,
+            "gains": 0,
+            "losses": 8,
+            "delta_pp": -15.686274509803921,
+            "ci95_pp": [
+              -25.49019607843137,
+              -5.882352941176471
+            ]
+          },
+          {
+            "dataset": "svamp",
+            "n": 51,
+            "gains": 7,
+            "losses": 3,
+            "delta_pp": 7.8431372549019605,
+            "ci95_pp": [
+              -3.9215686274509802,
+              19.607843137254903
+            ]
+          }
+        ]
+      },
+      "archived_replay": {
+        "n": 480,
+        "raw_exact": 417,
+        "visible_exact": 417,
+        "stop_equal": 479,
+        "state_equal": 458
+      }
+    },
+    "qwen": {
+      "n": 120,
+      "records": 360,
+      "allocation": {
+        "gsm8k": 40,
+        "svamp": 24,
+        "math500": 26,
+        "amc2023": 9,
+        "aime2024": 7,
+        "aime2025": 7,
+        "aime2026": 7
+      },
+      "arms": {
+        "short": {
+          "counts": {
+            "I": 51,
+            "C": 24,
+            "U": 45
+          },
+          "mean_seconds": 5.844153084167192,
+          "mean_nfe": 317.84166666666664,
+          "mean_input_positions": 422.7,
+          "max_vram_gib": 15.478040218353271,
+          "stop_counts": {
+            "length": 61,
+            "eos": 59
+          }
+        },
+        "direct_large": {
+          "counts": {
+            "C": 32,
+            "U": 66,
+            "I": 20,
+            "W": 2
+          },
+          "mean_seconds": 8.696988601916503,
+          "mean_nfe": 474.25,
+          "mean_input_positions": 579.1083333333333,
+          "max_vram_gib": 15.545701503753662,
+          "stop_counts": {
+            "eos": 95,
+            "length": 25
+          }
+        },
+        "prefix_policy": {
+          "counts": {
+            "C": 31,
+            "U": 68,
+            "I": 20,
+            "W": 1
+          },
+          "mean_seconds": 8.716514719608313,
+          "mean_nfe": 474.55833333333334,
+          "mean_input_positions": 864.6083333333333,
+          "max_vram_gib": 15.554284572601318,
+          "stop_counts": {
+            "eos": 93,
+            "length": 27
+          }
+        }
+      },
+      "contrasts": [
+        {
+          "from_arm": "short",
+          "to_arm": "prefix_policy",
+          "n": 120,
+          "gains": 7,
+          "losses": 0,
+          "delta_pp": 5.833333333333333,
+          "ci95_pp": [
+            2.5,
+            10
+          ],
+          "standardized_delta_pp": 5.181410256410256,
+          "standardized_ci95_pp": [
+            1.811965811965812,
+            9.422008547008549
+          ],
+          "p": 0.015625,
+          "transitions": {
+            "I->C": 7,
+            "C->C": 24,
+            "I->U": 23,
+            "I->I": 20,
+            "U->U": 45,
+            "I->W": 1
+          },
+          "by_dataset": [
+            {
+              "dataset": "aime2024",
+              "n": 7,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "aime2025",
+              "n": 7,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "aime2026",
+              "n": 7,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "amc2023",
+              "n": 9,
+              "gains": 3,
+              "losses": 0,
+              "delta_pp": 33.333333333333336,
+              "ci95_pp": [
+                0,
+                66.66666666666667
+              ]
+            },
+            {
+              "dataset": "gsm8k",
+              "n": 40,
+              "gains": 3,
+              "losses": 0,
+              "delta_pp": 7.5,
+              "ci95_pp": [
+                0,
+                17.5
+              ]
+            },
+            {
+              "dataset": "math500",
+              "n": 26,
+              "gains": 1,
+              "losses": 0,
+              "delta_pp": 3.8461538461538463,
+              "ci95_pp": [
+                0,
+                11.538461538461538
+              ]
+            },
+            {
+              "dataset": "svamp",
+              "n": 24,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            }
+          ],
+          "holm_p": 0.03125
+        },
+        {
+          "from_arm": "direct_large",
+          "to_arm": "prefix_policy",
+          "n": 120,
+          "gains": 1,
+          "losses": 2,
+          "delta_pp": -0.8333333333333334,
+          "ci95_pp": [
+            -4.166666666666667,
+            1.6666666666666667
+          ],
+          "standardized_delta_pp": -0.975,
+          "standardized_ci95_pp": [
+            -4.667307692307692,
+            1.846153846153846
+          ],
+          "p": 1,
+          "transitions": {
+            "C->C": 30,
+            "U->U": 65,
+            "I->I": 20,
+            "U->C": 1,
+            "C->U": 2,
+            "W->W": 1,
+            "W->U": 1
+          },
+          "by_dataset": [
+            {
+              "dataset": "aime2024",
+              "n": 7,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "aime2025",
+              "n": 7,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "aime2026",
+              "n": 7,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "amc2023",
+              "n": 9,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            },
+            {
+              "dataset": "gsm8k",
+              "n": 40,
+              "gains": 0,
+              "losses": 1,
+              "delta_pp": -2.5,
+              "ci95_pp": [
+                -7.5,
+                0
+              ]
+            },
+            {
+              "dataset": "math500",
+              "n": 26,
+              "gains": 1,
+              "losses": 1,
+              "delta_pp": 0,
+              "ci95_pp": [
+                -11.538461538461538,
+                11.538461538461538
+              ]
+            },
+            {
+              "dataset": "svamp",
+              "n": 24,
+              "gains": 0,
+              "losses": 0,
+              "delta_pp": 0,
+              "ci95_pp": [
+                0,
+                0
+              ]
+            }
+          ],
+          "holm_p": 1
+        }
+      ],
+      "descriptive_large_vs_short": {
+        "from_arm": "short",
+        "to_arm": "direct_large",
+        "n": 120,
+        "gains": 8,
+        "losses": 0,
+        "delta_pp": 6.666666666666667,
+        "ci95_pp": [
+          2.5,
+          10.833333333333334
+        ],
+        "standardized_delta_pp": 6.156410256410256,
+        "standardized_ci95_pp": [
+          2.308333333333333,
+          10.63888888888889
+        ],
+        "p": 0.0078125,
+        "transitions": {
+          "I->C": 8,
+          "C->C": 24,
+          "I->U": 21,
+          "I->I": 20,
+          "U->U": 45,
+          "I->W": 2
+        },
+        "by_dataset": [
+          {
+            "dataset": "aime2024",
+            "n": 7,
+            "gains": 0,
+            "losses": 0,
+            "delta_pp": 0,
+            "ci95_pp": [
+              0,
+              0
+            ]
+          },
+          {
+            "dataset": "aime2025",
+            "n": 7,
+            "gains": 0,
+            "losses": 0,
+            "delta_pp": 0,
+            "ci95_pp": [
+              0,
+              0
+            ]
+          },
+          {
+            "dataset": "aime2026",
+            "n": 7,
+            "gains": 0,
+            "losses": 0,
+            "delta_pp": 0,
+            "ci95_pp": [
+              0,
+              0
+            ]
+          },
+          {
+            "dataset": "amc2023",
+            "n": 9,
+            "gains": 3,
+            "losses": 0,
+            "delta_pp": 33.333333333333336,
+            "ci95_pp": [
+              0,
+              66.66666666666667
+            ]
+          },
+          {
+            "dataset": "gsm8k",
+            "n": 40,
+            "gains": 4,
+            "losses": 0,
+            "delta_pp": 10,
+            "ci95_pp": [
+              2.5,
+              20
+            ]
+          },
+          {
+            "dataset": "math500",
+            "n": 26,
+            "gains": 1,
+            "losses": 0,
+            "delta_pp": 3.8461538461538463,
+            "ci95_pp": [
+              0,
+              11.538461538461538
+            ]
+          },
+          {
+            "dataset": "svamp",
+            "n": 24,
+            "gains": 0,
+            "losses": 0,
+            "delta_pp": 0,
+            "ci95_pp": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "actions": {
+        "cache_free_prefix_replay": 61,
+        "preserve": 59
+      },
+      "prefix_policy_direct_raw_exact": 88,
+      "short_prefix_of_direct": 120
+    }
+  },
+  "fixture_count": 329
+}
