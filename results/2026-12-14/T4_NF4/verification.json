@@ -1,0 +1,39 @@
+{
+  "archive_sha256": "8a312ce6c8af134f7f23ccef83f25dd1a1b43dc567c51c4abfa176e03ce96201",
+  "nested_archive_sha256": "caef58918fbf571a780ec37c626471d38fa2208d1cda2cb923880107ddd2ec44",
+  "nested_common_files_identical": 345,
+  "record_digests_verified": 337,
+  "coverage": {
+    "qwen": {
+      "saved_records": 336,
+      "planned_records": 336,
+      "complete_groups": 28,
+      "planned_groups": 28
+    },
+    "factorial": {
+      "saved_records": 1,
+      "planned_records": 56,
+      "complete_groups": 0,
+      "planned_groups": 14
+    }
+  },
+  "qwen_cache_raw_agreement": 28,
+  "qwen_cache_state_agreement": 28,
+  "conditioned_prompt_hash_records": 0,
+  "conditioned_prompt_hash_expected": 84,
+  "environment": {
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "bitsandbytes": "0.49.0",
+    "transformers": "4.56.1",
+    "accelerate": "1.10.1",
+    "gpu": "Tesla T4",
+    "compute_capability": [
+      7,
+      5
+    ],
+    "python": "3.13.18",
+    "free_gib": 14.46075439453125,
+    "total_gib": 14.56317138671875
+  }
+}

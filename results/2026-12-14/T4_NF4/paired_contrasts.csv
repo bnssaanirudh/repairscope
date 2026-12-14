@@ -1,0 +1,6 @@
+from,to,n,gains,losses,delta_pp,exact_mcnemar_p,holm_p
+direct_large,cache_policy,28,0,0,0.0,1.0,1.0
+direct_large,vote,28,0,5,-17.857142857142858,0.0625,0.1875
+direct_large,finalize,28,0,6,-21.428571428571427,0.03125,0.125
+direct_large,verify_single,28,0,7,-25.0,0.015625,0.078125
+direct_large,verify_two,28,1,6,-17.857142857142858,0.125,0.25
