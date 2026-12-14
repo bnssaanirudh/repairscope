@@ -1,0 +1,11 @@
+stage,from,to,n,gains,losses,delta_pp,exact_mcnemar_p,holm_p
+factorial,short128,short256,7,0,0,0.0,1.0,1.0
+factorial,large128,large256,7,2,0,28.571428571428573,0.5,1.0
+factorial,short128,large128,7,0,0,0.0,1.0,1.0
+factorial,short256,large256,7,2,0,28.571428571428573,0.5,1.0
+published,author_conf,author_remdm,14,0,1,-7.142857142857143,1.0,1.0
+qwen,direct_large,cache_policy,7,0,0,0.0,1.0,1.0
+qwen,direct_large,vote,7,0,1,-14.285714285714286,1.0,1.0
+qwen,direct_large,finalize,7,0,0,0.0,1.0,1.0
+qwen,direct_large,verify_single,7,0,1,-14.285714285714286,1.0,1.0
+qwen,direct_large,verify_two,7,0,1,-14.285714285714286,1.0,1.0

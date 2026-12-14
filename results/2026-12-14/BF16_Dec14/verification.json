@@ -1,0 +1,21 @@
+{
+  "qwen_cache_raw_token_agreement": 7,
+  "qwen_cache_state_agreement": 7,
+  "conditioned_prompt_hashes": 21,
+  "repeat_agreement": {
+    "raw_token_ids": 12,
+    "visible_ids": 12,
+    "stop_reason": 12,
+    "scoring": 12
+  },
+  "record_counts": {
+    "qwen": 84,
+    "published": 42,
+    "factorial": 28,
+    "repeat": 12,
+    "seeds": 84
+  },
+  "distinct_question_hashes": 28,
+  "archive_sha256": "c1167cad7104951999f03157be8b423171c9b47c3fe202dbd081fc406b84493d",
+  "all_core_summary_complete": true
+}

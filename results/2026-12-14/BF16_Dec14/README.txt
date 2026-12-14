@@ -1,0 +1,1 @@
+Recomputed aggregate BF16 results for 250 archived records across 28 distinct question hashes. The replay script requires the restricted original evidence ZIP, which is not included. It does not export raw responses. No new inference or independent human validation is claimed. This aggregate snapshot is not a substitute for S3 or the full S8 analysis archive.
