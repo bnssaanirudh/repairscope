@@ -22,6 +22,15 @@ Notebooks are preserved as **source code**, but outputs may be stripped before p
 
 The archived 774 native-repair attempts comprise nonexchangeable cohorts and should not be pooled into a single success rate. On 36 archived E10 problems with a pre-specified manifest, the recovered router returned 20 correct compared with 24 under preservation; it repaired one initially unsuccessful response while damaging five initially correct responses. In R06, 256-token initial generation achieved 28/48 strict successes versus 4/48 at 128 tokens. A separate fixed R08 cohort produced 19/48 versus 0/48; 256-token regeneration also achieved 19/48. None of these results validates a universally superior repair policy.
 
+## Scientific update — 14 December 2026 (AMD BF16 and T4 NF4)
+
+- [AMD FAST V4 BF16 aggregates, paired contrasts, verification and replay code](results/2026-12-14/BF16_Dec14/): all 250 planned core records verified against the recovered archive; optional ALoDLM was not executed. The original source archive passed its 26-file checksum manifest. Only 28 unique question hashes across the BF16 evidence; repeated seeds and arms are not independent.
+- [R32 CPU reconciliation and reproducible tables](results/2026-12-14/R32_CPU/): aggregate package passed its checksum manifest and 145 arithmetic checks.
+- [T4 NF4 aggregates and verification](results/2026-12-14/T4_NF4/): 336/336 Qwen records (28 complete groups); only 1/56 factorial records (zero complete groups). NF4 conditioned-prompt hashes were absent (0/84), so exact conditioned prompt identity cannot be verified. Keep NF4 and BF16 separate; neither validates independent human assessment.
+- [FAST V4 campaign source and handoff status](research/amd_fast_v4_2026_12_14/README.md): selected original configuration, launchers, environment checks and tests, with the original source hash manifest and explicit remaining source-transfer status.
+
+All public results are aggregates. The original private record archives, questions, references, raw generated outputs, item-level hashes, weights and restricted upstream source are intentionally not mirrored. These exploratory results do not establish equivalence or an independently confirmed repair mechanism.
+
 ## Scientific update — 9 December 2026 (R29 completed)
 
 See [R29 results and scope](results/2026-12-09/README.md), [verified aggregates](results/2026-12-09/verified_summary.json) and [paired effects by benchmark](results/2026-12-09/paired_effects.csv). Both frozen studies completed (1,080 arm records). LLaDA large-canvas step doubling yields +4.17 pp (95% CI -1.25 to 9.58, Holm p=0.338) at approximately double decoding time. Qwen3 cache-free prefix replay improves on the short baseline (+5.83 pp, adjusted p=0.03125) but not direct larger generation (-0.83 pp, adjusted p=1). The previous confound is partially addressed, not conclusively explained. No independent human ratings are claimed.
