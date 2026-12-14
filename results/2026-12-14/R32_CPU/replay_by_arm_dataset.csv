@@ -1,0 +1,17 @@
+,,raw_exact,raw_exact,visible_exact,visible_exact,stop_equal,stop_equal,state_equal,state_equal
+,,sum,count,sum,count,sum,count,sum,count
+arm,dataset,,,,,,,,
+large128,aime2024,7,12,7,12,12,12,11,12
+large128,aime2025,10,12,10,12,12,12,12,12
+large128,aime2026,10,12,10,12,12,12,11,12
+large128,amc2023,16,18,16,18,18,18,18,18
+large128,gsm8k,73,84,73,84,83,84,77,84
+large128,math500,43,51,43,51,51,51,50,51
+large128,svamp,47,51,47,51,51,51,49,51
+short128,aime2024,7,12,7,12,12,12,10,12
+short128,aime2025,10,12,10,12,12,12,11,12
+short128,aime2026,10,12,10,12,12,12,10,12
+short128,amc2023,17,18,17,18,18,18,17,18
+short128,gsm8k,75,84,75,84,84,84,81,84
+short128,math500,43,51,43,51,51,51,50,51
+short128,svamp,49,51,49,51,51,51,51,51

@@ -1,0 +1,2 @@
+RepairScope-X supplementary aggregate evidence
+The R32 CPU and December 14 BF16 snapshots are separate. They overlap other reported studies and must not be pooled as independent observations. No question-level records, original benchmark problems, gold answers, response text, or reviewer identities are supplied. R32 arithmetic and hashes can be checked locally; BF16 replay requires authorized private evidence. No public deposit or DOI is claimed.

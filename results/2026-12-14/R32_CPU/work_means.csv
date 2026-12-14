@@ -1,0 +1,7 @@
+model,arm,wall_seconds,new_tokens,forward_calls,forward_input_positions,outer_steps,recurrent_passes,loop_token_passes,strict
+GSAI-ML/LLaDA-8B-Instruct,large,5.126714148058982,701.44,128.0,102867.712,,,,0.376
+GSAI-ML/LLaDA-8B-Instruct,small,3.5944984408369884,350.72,128.0,57975.552,,,,0.399
+Qwen/Qwen3-8B,large,7.399802605666056,409.073,409.073,508.264,,,,0.312
+Qwen/Qwen3-8B,small,5.363746799644996,289.649,289.649,388.84,,,,0.213
+amazon/ALoDLM-8B,large,6.256511073750836,327.971,,,129.873,330.009,6162.322,0.675
+amazon/ALoDLM-8B,small,5.284304762368054,275.099,,,108.107,276.359,5123.476,0.424

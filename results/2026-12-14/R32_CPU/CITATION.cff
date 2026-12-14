@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the accompanying manuscript and this versioned aggregate snapshot."
+title: "RepairScope-X: Aggregate evaluation evidence, R32 CPU revision"
+version: "R32-CPU-rc2"
+authors:
+  - family-names: Badampudi
+    given-names: Agasthya Anirudh
+  - name: Subramaniyaswamy V
+repository-code: "https://github.com/bnssaanirudh/repairscope"

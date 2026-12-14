@@ -1,0 +1,61 @@
+{
+  "finalization": {
+    "n": 120,
+    "finalize_fail": 91,
+    "fail_length": 87,
+    "source_length": 113,
+    "final_length": 89,
+    "direct_length": 3,
+    "direct_only": 81,
+    "direct_only_finalize_length": 78
+  },
+  "recovery_pairs": 15,
+  "recovery_unique_questions": 14,
+  "recovery_both_covered": 0,
+  "recovery_source_covered": 4,
+  "recovery_result_covered": 2,
+  "recovery_source_false": 2,
+  "recovery_result_false": 0,
+  "recovery_error_disappears": 0,
+  "regressions": 125,
+  "regression_large_covered": 12,
+  "regression_large_false": 3,
+  "alternative": [
+    {
+      "model": "GSAI-ML_LLaDA-8B-Instruct",
+      "n": 1000,
+      "small": 393,
+      "large": 376,
+      "gains": 99,
+      "losses": 116,
+      "delta_pp": -1.7000000000000002,
+      "ci_low": -4.5,
+      "ci_high": 1.1,
+      "exact_p": 0.275154429921653
+    },
+    {
+      "model": "Qwen_Qwen3-8B",
+      "n": 1000,
+      "small": 453,
+      "large": 655,
+      "gains": 202,
+      "losses": 0,
+      "delta_pp": 20.200000000000003,
+      "ci_low": 17.8,
+      "ci_high": 22.6,
+      "exact_p": 3.111507638930571e-61
+    },
+    {
+      "model": "amazon_ALoDLM-8B",
+      "n": 1000,
+      "small": 487,
+      "large": 736,
+      "gains": 249,
+      "losses": 0,
+      "delta_pp": 24.9,
+      "ci_low": 22.4,
+      "ci_high": 27.4,
+      "exact_p": 2.210859150104178e-75
+    }
+  ]
+}
